@@ -1,0 +1,6 @@
+metric,value
+raw_rows,5972150
+cleaned_rows,5778203
+unmatched_pickup_zones,1240
+unmatched_dropoff_zones,20707
+final_rows,5778203

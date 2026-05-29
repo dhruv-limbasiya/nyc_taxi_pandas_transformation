@@ -1,0 +1,169 @@
+pickup_hour,pickup_borough,revenue
+0,Bronx,2986.08
+1,Bronx,2522.1
+2,Bronx,891.49
+3,Bronx,3220.58
+4,Bronx,13066.789999999999
+5,Bronx,25393.81
+6,Bronx,36079.19
+7,Bronx,38605.06
+8,Bronx,34472.78
+9,Bronx,34914.29
+10,Bronx,33913.04
+11,Bronx,31054.71
+12,Bronx,30804.92
+13,Bronx,27210.34
+14,Bronx,21924.95
+15,Bronx,19038.21
+16,Bronx,17147.46
+17,Bronx,15429.0
+18,Bronx,10803.789999999999
+19,Bronx,6171.01
+20,Bronx,4038.27
+21,Bronx,4311.79
+22,Bronx,3690.48
+23,Bronx,4244.12
+0,Brooklyn,45458.34
+1,Brooklyn,33854.56
+2,Brooklyn,27097.38
+3,Brooklyn,29584.97
+4,Brooklyn,42530.3
+5,Brooklyn,55879.21
+6,Brooklyn,94396.5
+7,Brooklyn,116968.15
+8,Brooklyn,126013.25
+9,Brooklyn,109805.05
+10,Brooklyn,86763.64
+11,Brooklyn,82960.08
+12,Brooklyn,85295.35
+13,Brooklyn,75849.39
+14,Brooklyn,65611.08
+15,Brooklyn,66777.02
+16,Brooklyn,61286.11
+17,Brooklyn,61837.42
+18,Brooklyn,59733.1
+19,Brooklyn,43655.92
+20,Brooklyn,34952.24
+21,Brooklyn,32357.53
+22,Brooklyn,49164.91
+23,Brooklyn,60031.11
+0,EWR,0.0
+1,EWR,0.0
+2,EWR,97.2
+3,EWR,12.0
+4,EWR,142.8
+5,EWR,177.8
+6,EWR,885.9
+7,EWR,0.0
+8,EWR,379.38
+9,EWR,110.88
+10,EWR,424.3
+11,EWR,340.88
+12,EWR,587.35
+13,EWR,1383.63
+14,EWR,1062.0
+15,EWR,532.6
+16,EWR,1685.06
+17,EWR,965.81
+18,EWR,535.66
+19,EWR,646.27
+20,EWR,97.2
+21,EWR,0.0
+22,EWR,0.0
+23,EWR,113.26
+0,Manhattan,3069467.1
+1,Manhattan,2180932.54
+2,Manhattan,1530196.22
+3,Manhattan,1053581.67
+4,Manhattan,829833.21
+5,Manhattan,811116.72
+6,Manhattan,1501358.87
+7,Manhattan,3173188.28
+8,Manhattan,4615234.86
+9,Manhattan,5021599.37
+10,Manhattan,5369345.09
+11,Manhattan,5922702.54
+12,Manhattan,6419298.64
+13,Manhattan,6675092.14
+14,Manhattan,7221161.06
+15,Manhattan,7378733.6
+16,Manhattan,7951221.57
+17,Manhattan,8756981.3
+18,Manhattan,8999362.18
+19,Manhattan,7509104.59
+20,Manhattan,6388155.57
+21,Manhattan,6549465.42
+22,Manhattan,5868276.02
+23,Manhattan,4387343.4
+0,Queens,1094544.73
+1,Queens,339268.35
+2,Queens,125516.91
+3,Queens,87216.63
+4,Queens,113859.67
+5,Queens,386895.17
+6,Queens,710995.46
+7,Queens,927360.77
+8,Queens,992171.42
+9,Queens,1255935.92
+10,Queens,1452584.77
+11,Queens,1285911.35
+12,Queens,1576674.72
+13,Queens,1909030.07
+14,Queens,2374094.41
+15,Queens,2419908.75
+16,Queens,2826999.38
+17,Queens,2411539.04
+18,Queens,2284655.57
+19,Queens,2542779.75
+20,Queens,2295047.78
+21,Queens,2156264.94
+22,Queens,2174311.23
+23,Queens,2007033.85
+0,Staten Island,280.55
+1,Staten Island,261.03
+2,Staten Island,111.48
+3,Staten Island,151.22
+4,Staten Island,217.78
+5,Staten Island,354.53
+6,Staten Island,662.07
+7,Staten Island,123.65
+8,Staten Island,385.98
+9,Staten Island,295.82000000000005
+10,Staten Island,47.46
+11,Staten Island,161.0
+12,Staten Island,227.64
+13,Staten Island,180.37
+14,Staten Island,55.559999999999995
+15,Staten Island,206.54
+16,Staten Island,504.39
+17,Staten Island,0.0
+18,Staten Island,60.04
+19,Staten Island,19.08
+20,Staten Island,143.82
+21,Staten Island,205.92000000000002
+22,Staten Island,216.57999999999998
+23,Staten Island,340.52
+0,Unknown,14604.14
+1,Unknown,9192.05
+2,Unknown,6591.71
+3,Unknown,4919.08
+4,Unknown,4404.5
+5,Unknown,4766.1
+6,Unknown,8091.83
+7,Unknown,18123.57
+8,Unknown,19538.09
+9,Unknown,21926.51
+10,Unknown,22608.5
+11,Unknown,25840.62
+12,Unknown,26484.35
+13,Unknown,29589.82
+14,Unknown,33171.64
+15,Unknown,33743.93
+16,Unknown,35192.15
+17,Unknown,35949.98
+18,Unknown,33559.53
+19,Unknown,29363.84
+20,Unknown,26164.32
+21,Unknown,25382.27
+22,Unknown,25281.03
+23,Unknown,20347.24
